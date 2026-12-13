@@ -52,7 +52,7 @@ All data is saved in **binary files**, so records stay safe even after the progr
 
 ---
 
-## 🖥️ Screenshots
+## 🖥️ Interface
 
 ### 🏠 Main Menu
 ```text
