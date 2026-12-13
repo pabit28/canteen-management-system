@@ -1,0 +1,8 @@
+# compiled files
+*.exe
+*.o
+cms
+
+# data files created when the program runs
+menu.dat
+sales.dat
