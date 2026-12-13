@@ -195,18 +195,6 @@ canteen-management-system/
 
 ---
 
-## 🗓️ Project Timeline (8 Weeks)
-
-| Task | W1 | W2 | W3 | W4 | W5 | W6 | W7 | W8 |
-|------|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| Requirement Analysis | 🟩 | | | | | | | |
-| Design (Flowchart & Algorithm) | | 🟩 | | | | | | |
-| Menu & Item Module | | | 🟩 | | | | | |
-| Order & Billing Module | | | | 🟩 | | | | |
-| File Handling & Reports | | | | | 🟩 | | | |
-| Testing & Debugging | | | | | | 🟩 | 🟩 | |
-| Documentation & Presentation | | | | | | | | 🟩 |
-
 ---
 
 ## 🔮 Future Scope
