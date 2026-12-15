@@ -211,7 +211,6 @@ canteen-management-system/
 | Name | Roll No. |
 |------|----------|
 | **Pabit Chaudhary** | KCC392026 |
-| **Rajan Chaurasiya** | KCC322026 |
 | **Yubraj Saud** | KCC522026 |
 
 🎓 **BCAIT I Semester**
